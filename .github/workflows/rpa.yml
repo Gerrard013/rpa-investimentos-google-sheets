@@ -9,6 +9,11 @@ jobs:
   run-rpa:
     runs-on: ubuntu-latest
 
+    env:
+      EMAIL_REMETENTE: ${{ secrets.EMAIL_REMETENTE }}
+      EMAIL_SENHA_APP: ${{ secrets.EMAIL_SENHA_APP }}
+      EMAIL_DESTINO: ${{ secrets.EMAIL_DESTINO }}
+
     steps:
       - name: Baixar código do GitHub
         uses: actions/checkout@v4
